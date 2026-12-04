@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+// A calm masthead lets the eye settle before the smaller blocks begin.
 import { join } from "node:path";
 import { deflateSync } from "node:zlib";
 
